@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.chrikiapp.xyz/sitemaps.xml
+Sitemap: https://www.chrikiapp.xyz/sitemap2.xml
