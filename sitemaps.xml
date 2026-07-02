@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Main Landing Page -->
   <url>
-    <loc>https://chriki.com/</loc>
+    <loc>https://www.chrikiapp.xyz/</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
@@ -10,13 +10,13 @@
   
   <!-- Active Public Transportation Guides (Oran and Sidi Bel Abbes) -->
   <url>
-    <loc>https://chriki.com/public-transportation-oran.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-oran.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-sidi-bel-abbes.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-sidi-bel-abbes.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
@@ -24,49 +24,49 @@
   
   <!-- Wilaya Landing Pages / Contribution Channels -->
   <url>
-    <loc>https://chriki.com/public-transportation-algiers.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-algiers.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-constantine.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-constantine.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-annaba.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-annaba.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-setif.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-setif.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-blida.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-blida.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-tizi-ouzou.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-tizi-ouzou.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-batna.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-batna.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://chriki.com/public-transportation-tlemcen.html</loc>
+    <loc>https://www.chrikiapp.xyz/public-transportation-tlemcen.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
@@ -74,7 +74,7 @@
   
   <!-- Privacy Policy -->
   <url>
-    <loc>https://chriki.com/privacy.html</loc>
+    <loc>https://www.chrikiapp.xyz/privacy.html</loc>
     <lastmod>2026-06-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.30</priority>
