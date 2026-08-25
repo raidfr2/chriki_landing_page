@@ -363,4 +363,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.30</priority>
   </url>
+  <!-- Contribution page -->
+  <url>
+    <loc>https://www.chrikiapp.xyz/contrubite.html</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
 </urlset>
