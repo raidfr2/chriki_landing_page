@@ -68,6 +68,16 @@
       "permanent": true
     },
     {
+      "source": "/oran/bus-102",
+      "destination": "/oran",
+      "permanent": false
+    },
+    {
+      "source": "/fr/oran/bus-102",
+      "destination": "/fr/oran",
+      "permanent": false
+    },
+    {
       "source": "/sitemap2.xml",
       "destination": "/sitemap.xml",
       "permanent": true
